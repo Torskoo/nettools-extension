@@ -1,0 +1,41 @@
+{
+  "manifest_version": 2,
+  "name": "NetTools",
+  "version": "1.0",
+  "description": "Extension pour effectuer des tests réseau (ping, nmap, traceroute) via une API externe",
+  "author": "Tom Noel",
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "https://*/*",
+    "http://*/*"
+  ],
+
+  "browser_action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "NetTools",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+
+  "web_accessible_resources": [
+    "icons/*.png"
+  ]
+}
